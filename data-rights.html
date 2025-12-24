@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Rights - Digital Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- GDPR Consent Banner -->
+    <div id="gdpr-consent" class="gdpr-banner">
+        <div class="gdpr-content">
+            <p>We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies. 
+               <a href="privacy.html">Learn more</a></p>
+            <div class="gdpr-buttons">
+                <button id="gdpr-accept" class="btn btn-primary">Accept</button>
+                <button id="gdpr-reject" class="btn btn-secondary">Reject</button>
+                <button id="gdpr-preferences" class="btn btn-text">Preferences</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <a href="index.html">
+                        <span>Exyz</span>
+                    </a>
+                </div>
+               
+<!-- Add this in the header section, next to cart icon -->
+<div class="currency-selector">
+    <select id="currency-selector" aria-label="Select currency">
+        <option value="USD">USD ($)</option>
+        <option value="NGN">NGN (₦)</option>
+        <option value="GHS">GHS (GH₵)</option>
+        <option value="KES">KES (KSh)</option>
+        <option value="ZAR">ZAR (R)</option>
+        <option value="EUR">EUR (€)</option>
+        <option value="GBP">GBP (£)</option>
+        <option value="CAD">CAD (C$)</option>
+        <option value="AUD">AUD (A$)</option>
+    </select>
+</div>
+
+                <div class="header-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun" style="display: none;"></i>
+                    </button>
+                    <button class="cart-icon" id="cart-icon" aria-label="Shopping cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+            
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                    <li><a href="faq.html"><i class="fas fa-question-circle"></i> FAQ</a></li>
+                    <li><a href="privacy.html"><i class="fas fa-shield-alt"></i> Privacy</a></li>
+                    <li><a href="terms.html"><i class="fas fa-file-contract"></i> Terms</a></li>
+                    <li><a href="data-rights.html" class="active"><i class="fas fa-user-lock"></i> Data Rights</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+               <!-- <h1>Your Data Rights</h1> -->
+                <p>Understanding and exercising your data protection rights under GDPR, CCPA, and other privacy laws</p>
+            </div>
+
+            <div class="legal-content">
+                <div class="data-rights-intro" style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; padding: 30px; border-radius: var(--border-radius); margin-bottom: 40px;">
+                    <h2 style="color: white; margin-bottom: 15px;">Take Control of Your Data</h2>
+                    <p>At Exyz Digital Store believe in transparency and giving you control over your personal data. This page explains your rights and how to exercise them.
+                </div>
+
+                <div class="rights-overview" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 40px;">
+                    <div class="right-card" style="background: var(--card-bg); padding: 25px; border-radius: var(--border-radius); border: 1px solid var(--border-color);">
+                        <div style="background: var(--primary-color); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 15px;">
+                            <i class="fas fa-eye" style="color: white; font-size: 1.5rem;"></i>
+                        </div>
+                        <h3 style="color: var(--text-color); margin-bottom: 10px;">Right to Access</h3>
+                        <p style="color: var(--text-secondary);">You have the right to know what personal data we collect about you and how we use it.</p>
+                    </div>
+                    
+                    <div class="right-card" style="background: var(--card-bg); padding: 25px; border-radius: var(--border-radius); border: 1px solid var(--border-color);">
+                        <div style="background: var(--primary-color); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 15px;">
+                            <i class="fas fa-edit" style="color: white; font-size: 1.5rem;"></i>
+                        </div>
+                        <h3 style="color: var(--text-color); margin-bottom: 10px;">Right to Correction</h3>
+                        <p style="color: var(--text-secondary);">You can request corrections to inaccurate or incomplete personal data.</p>
+                    </div>
+                    
+                    <div class="right-card" style="background: var(--card-bg); padding: 25px; border-radius: var(--border-radius); border: 1px solid var(--border-color);">
+                        <div style="background: var(--primary-color); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 15px;">
+                            <i class="fas fa-trash" style="color: white; font-size: 1.5rem;"></i>
+                        </div>
+                        <h3 style="color: var(--text-color); margin-bottom: 10px;">Right to Deletion</h3>
+                        <p style="color: var(--text-secondary);">You can request deletion of your personal data under certain circumstances.</p>
+                    </div>
+                </div>
+
+                <h2>Your Data Protection Rights Explained</h2>
+                
+                <div class="right-detail" style="margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid var(--border-color);">
+                    <h3 style="color: var(--primary-color); margin-bottom: 15px;">
+                        <i class="fas fa-eye" style="margin-right: 10px;"></i> Right to Access
+                    </h3>
+                    <p>You have the right to request copies of your personal data. We will provide:</p>
+                    <ul>
+                        <li>The categories of personal data we process</li>
+                        <li>The purposes of processing</li>
+                        <li>The categories of recipients with whom we share data</li>
+                        <li>The retention period for your data</li>
+                        <li>Information about your other rights</li>
+                    </ul>
+                </div>
+
+                <div class="right-detail" style="margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid var(--border-color);">
+                    <h3 style="color: var(--primary-color); margin-bottom: 15px;">
+                        <i class="fas fa-edit" style="margin-right: 10px;"></i> Right to Rectification
+                    </h3>
+                    <p>You have the right to request correction of inaccurate personal data and completion of incomplete data. This includes:</p>
+                    <ul>
+                        <li>Updating your contact information</li>
+                        <li>Correcting billing addresses</li>
+                        <li>Updating account preferences</li>
+                        <li>Correcting any other inaccurate information</li>
+                    </ul>
+                </div>
+
+                <div class="right-detail" style="margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid var(--border-color);">
+                    <h3 style="color: var(--primary-color); margin-bottom: 15px;">
+                        <i class="fas fa-trash" style="margin-right: 10px;"></i> Right to Erasure ("Right to be Forgotten")
+                    </h3>
+                    <p>You have the right to request deletion of your personal data when:</p>
+                    <ul>
+                        <li>The data is no longer necessary for its original purpose</li>
+                        <li>You withdraw your consent (where processing is based on consent)</li>
+                        <li>You object to processing and there are no overriding legitimate grounds</li>
+                        <li>The data was processed unlawfully</li>
+                        <li>Deletion is required to comply with legal obligations</li>
+                    </ul>
+                    <p><strong>Note:</strong> We may need to retain certain data for legal or regulatory purposes.</p>
+                </div>
+
+                <div class="right-detail" style="margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid var(--border-color);">
+                    <h3 style="color: var(--primary-color); margin-bottom: 15px;">
+                        <i class="fas fa-pause" style="margin-right: 10px;"></i> Right to Restrict Processing
+                    </h3>
+                    <p>You have the right to request restriction of processing when:</p>
+                    <ul>
+                        <li>You contest the accuracy of data</li>
+                        <li>The processing is unlawful but you oppose erasure</li>
+                        <li>We no longer need the data but you require it for legal claims</li>
+                        <li>You have objected to processing pending verification</li>
+                    </ul>
+                </div>
+
+                <div class="right-detail" style="margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid var(--border-color);">
+                    <h3 style="color: var(--primary-color); margin-bottom: 15px;">
+                        <i class="fas fa-download" style="margin-right: 10px;"></i> Right to Data Portability
+                    </h3>
+                    <p>You have the right to receive your personal data in a structured, commonly used, and machine-readable format and to transmit it to another controller when:</p>
+                    <ul>
+                        <li>Processing is based on consent or a contract</li>
+                        <li>Processing is carried out by automated means</li>
+                    </ul>
+                    <p>We will provide your data in JSON or CSV format upon request.</p>
+                </div>
+
+                <div class="right-detail" style="margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid var(--border-color);">
+                    <h3 style="color: var(--primary-color); margin-bottom: 15px;">
+                        <i class="fas fa-ban" style="margin-right: 10px;"></i> Right to Object
+                    </h3>
+                    <p>You have the right to object to processing of your personal data based on:</p>
+                    <ul>
+                        <li>Legitimate interests or performance of a task in the public interest</li>
+                        <li>Direct marketing purposes</li>
+                        <li>Processing for scientific/historical research or statistics</li>
+                    </ul>
+                </div>
+
+                <div class="right-detail" style="margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid var(--border-color);">
+                    <h3 style="color: var(--primary-color); margin-bottom: 15px;">
+                        <i class="fas fa-user-shield" style="margin-right: 10px;"></i> Right to Withdraw Consent
+                    </h3>
+                    <p>Where processing is based on consent, you have the right to withdraw consent at any time. Withdrawal does not affect the lawfulness of processing before withdrawal.</p>
+                    <p>You can manage your cookie preferences through our <button class="btn-text" id="open-cookie-preferences" style="color: var(--primary-color);">cookie preferences</button> tool.</p>
+                </div>
+
+                <div class="right-detail" style="margin-bottom: 30px;">
+                    <h3 style="color: var(--primary-color); margin-bottom: 15px;">
+                        <i class="fas fa-bell" style="margin-right: 10px;"></i> Right to Not Be Subject to Automated Decision-Making
+                    </h3>
+                    <p>You have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning you or similarly significantly affects you.</p>
+                    <p>DigitalStore does not use fully automated decision-making that produces legal or similarly significant effects.</p>
+                </div>
+
+                <h2>How to Exercise Your Rights</h2>
+                
+                <div class="exercise-methods" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 30px;">
+                    <div class="method-card" style="background: var(--card-bg); padding: 25px; border-radius: var(--border-radius); border: 1px solid var(--border-color);">
+                        <h4 style="color: var(--text-color); margin-bottom: 15px;">
+                            <i class="fas fa-envelope" style="color: var(--primary-color); margin-right: 10px;"></i> Email Request
+                        </h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 15px;">Send an email to our Data Protection Officer:</p>
+                        <p style="font-weight: 600; color: var(--primary-color);">hi@exyz.store</p>
+                    </div>
+                    
+                    <div class="method-card" style="background: var(--card-bg); padding: 25px; border-radius: var(--border-radius); border: 1px solid var(--border-color);">
+                        <h4 style="color: var(--text-color); margin-bottom: 15px;">
+                            <i class="fas fa-user-cog" style="color: var(--primary-color); margin-right: 10px;"></i> Account Dashboard
+                        </h4>
+                        <p style="color: var(--text-secondary);">Log into your account to:</p>
+                        <ul style="color: var(--text-secondary); margin-top: 10px;">
+                            <li>Update your personal information</li>
+                            <li>Download your data</li>
+                            <li>Manage communication preferences</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="method-card" style="background: var(--card-bg); padding: 25px; border-radius: var(--border-radius); border: 1px solid var(--border-color);">
+                        <h4 style="color: var(--text-color); margin-bottom: 15px;">
+                            <i class="fas fa-file-alt" style="color: var(--primary-color); margin-right: 10px;"></i> Online Form
+                        </h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 15px;">Use our online data request form:</p>
+                        <a href="page.html" class="btn btn-outline" id="data-request-form" style="width: 100%; text-decoration: none; display: inline-block; text-align: center;">
+                            <i class="fas fa-download"></i> Submit Data Request
+                        </a>
+                    </div>
+                </div>
+
+                <h2>Verification Process</h2>
+                <p>To protect your privacy and security, we may need to verify your identity before processing certain requests. We may ask for:</p>
+                <ul>
+                    <li>Information to confirm your identity</li>
+                    <li>Proof of authorization (if requesting on behalf of someone else)</li>
+                    <li>Additional information to locate your data</li>
+                </ul>
+                <p>We will respond to your request within 30 days. If we need more time, we will notify you and explain the reason.</p>
+
+                <h2>No Fee Usually Required</h2>
+                <p>You will not have to pay a fee to exercise your rights. However, we may charge a reasonable fee if your request is clearly unfounded, repetitive, or excessive.</p>
+
+                <h2>Right to Lodge a Complaint</h2>
+                <p>If you believe we have not addressed your concerns adequately, you have the right to lodge a complaint with a supervisory authority:</p>
+                <ul>
+                    <li><strong>EU/EEA:</strong> Your local data protection authority</li>
+                    <li><strong>UK:</strong> Information Commissioner's Office (ICO)</li>
+                    <li><strong>California:</strong> California Privacy Protection Agency (CPPA)</li>
+                </ul>
+
+                <div class="contact-info" style="background: var(--light-color); padding: 25px; border-radius: var(--border-radius); margin-top: 40px;">
+                    <h3 style="color: var(--text-color); margin-bottom: 15px;">Contact Our Data Protection Team</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                        <div>
+                            <h4 style="color: var(--primary-color); margin-bottom: 10px;">Data Protection Officer</h4>
+                            <p style="color: var(--text-secondary);">Email: hi@exyz.store</p>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--primary-color); margin-bottom: 10px;">General Privacy Inquiries</h4>
+                            <p style="color: var(--text-secondary);">Email: hi@exyz.store</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="last-updated">
+                    <p><strong>Last Updated:</strong> December 1, 2025</p>
+                    <p>This page is reviewed and updated regularly to reflect changes in data protection laws.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+            <button class="close-cart" id="close-cart" aria-label="Close cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</button>
+            <button class="btn btn-outline btn-block" id="clear-cart">Clear Cart</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Exyz Digital Store</h3>
+                    <p>Your all-in-one store for premium digital products since 2018.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="data-rights.html">Data Rights</a></li>
+                        <li><a href="contact.html#support">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="faq.html">FAQ & Help Center</a></li>
+                        <li><a href="contact.html">Contact Support</a></li>
+                        <li><a href="terms.html#refunds">Refund Policy</a></li>
+                        <li><a href="terms.html#licensing">Licensing</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Exyz Digital Store. All rights reserved.</p>
+                <p>GDPR Compliant | Secure Payments | 100% Digital Delivery</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+<script src="js/api-client.js"></script>
+<script src="js/products-secure.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/currency.js"></script>
+<script src="js/main.js"></script>
+
+<!-- For checkout page, add: -->
+<script src="js/checkout.js"></script>
+
+<!-- For thank you page, add: -->
+<script src="js/thank-you.js"></script>
+<script src="js/currency-patch.js"></script>
+</body>
+</html>

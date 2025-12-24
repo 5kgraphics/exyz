@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Start With $1 • Resell & Keep 100%</title>
+
+<style>
+:root {
+  --primary:#0f172a;
+  --accent:#22c55e;
+  --secondary:#3b82f6;
+  --bg:#f8fafc;
+  --card:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--primary);
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero h1{
+  font-size:clamp(2.2rem,5vw,3.4rem);
+  font-weight:900;
+  margin-bottom:15px;
+}
+
+.hero h1 span{
+  color:var(--accent);
+}
+
+.hero p{
+  max-width:760px;
+  margin:0 auto 30px;
+  font-size:1.1rem;
+  color:#475569;
+}
+
+/* CTA */
+.cta-group{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.cta{
+  text-decoration:none;
+  padding:16px 30px;
+  border-radius:14px;
+  font-weight:800;
+  font-size:1rem;
+  min-width:250px;
+  transition:.2s ease;
+}
+
+.cta:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.cta.primary{
+  background:var(--accent);
+  color:#022c22;
+}
+
+.cta.secondary{
+  background:var(--secondary);
+  color:#fff;
+}
+
+/* INFO GRID */
+.grid{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:var(--card);
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 12px 30px rgba(0,0,0,.06);
+}
+
+.card h3{
+  margin-bottom:12px;
+  font-size:1.25rem;
+}
+
+.card p{
+  color:#475569;
+}
+
+/* PRODUCT CATEGORIES */
+.categories {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.categories h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.categories h2 span {
+  color: var(--accent);
+}
+
+.categories-subtitle {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #475569;
+  font-size: 1.1rem;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.category-card {
+  background: var(--card);
+  padding: 30px 25px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.06);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card h3 {
+  margin: 15px 0 10px;
+  font-size: 1.3rem;
+}
+
+.category-card p {
+  color: #475569;
+  margin-bottom: 0;
+}
+
+.category-icon {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  display: block;
+}
+
+/* PRODUCT SHOWCASE */
+.product-showcase {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.product-showcase h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.product-showcase h2 span {
+  color: var(--accent);
+}
+
+.product-showcase-subtitle {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #475569;
+  font-size: 1.1rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.product-card {
+  background: var(--card);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0,0,0,.06);
+}
+
+.product-header {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 3.5rem;
+}
+
+.product-content {
+  padding: 25px;
+}
+
+.product-content h3 {
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+}
+
+.product-content p {
+  color: #475569;
+  margin-bottom: 0;
+}
+
+/* Color variations for product cards */
+.product-card:nth-child(1) .product-header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.product-card:nth-child(2) .product-header { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+.product-card:nth-child(3) .product-header { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+.product-card:nth-child(4) .product-header { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+.product-card:nth-child(5) .product-header { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+.product-card:nth-child(6) .product-header { background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); }
+
+/* MRR SECTION */
+.mrr{
+  margin-top:80px;
+  background:linear-gradient(135deg,#ecfeff,#f0fdf4);
+  padding:50px 30px;
+  border-radius:22px;
+  text-align:center;
+}
+
+.mrr h2{
+  font-size:2rem;
+  margin-bottom:15px;
+}
+
+.mrr h2 span{
+  color:var(--accent);
+}
+
+.mrr ul{
+  max-width:700px;
+  margin:25px auto;
+  text-align:left;
+}
+
+.mrr li{
+  margin-bottom:12px;
+  font-weight:600;
+}
+
+/* PRICING */
+.pricing{
+  margin-top:80px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+.pricing-btn{
+  margin-top: 25px;
+  display: inline-block;
+}
+
+@media (max-width: 480px){
+  .pricing-btn{
+    margin-top: 30px;
+  }
+}
+
+.price-box{
+  background:var(--card);
+  padding:35px;
+  border-radius:22px;
+  text-align:center;
+  box-shadow:0 14px 35px rgba(0,0,0,.08);
+}
+
+.price-box.featured{
+  border:3px solid var(--accent);
+}
+
+.price{
+  font-size:3.2rem;
+  font-weight:900;
+  margin:15px 0;
+}
+
+.badge{
+  background:var(--accent);
+  padding:6px 16px;
+  border-radius:999px;
+  font-weight:800;
+  font-size:.8rem;
+  display:inline-block;
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  margin-top:90px;
+  padding:30px;
+  text-align:center;
+  font-size:.85rem;
+  color:#64748b;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<section class="hero">
+  <h1>Buy Once.<br><span>Resell & Keep 100%</span></h1>
+  <p>
+    Get beginner-friendly digital products with
+    <strong>Master Resell Rights (MRR)</strong>.
+    Use them personally or resell them as your own.
+    Start small. Scale at your pace.
+  </p>
+
+  <div class="cta-group">
+    <a href="#store" class="cta primary">💰 Buy $1 Products</a>
+    <a href="#bundle" class="cta secondary">🔥 Get $3 Full Bundle</a>
+  </div>
+</section>
+
+<section class="grid">
+  <div class="card">
+    <h3>Master Resell Rights</h3>
+    <p>
+      You're allowed to resell these products
+      and keep 100% of the profit.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>No Experience Needed</h3>
+    <p>
+      Perfect for beginners. Simple tools,
+      clear instructions, instant access.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>One-Time Payment</h3>
+    <p>
+      Buy once. No subscriptions.
+      Use or resell anytime.
+    </p>
+  </div>
+</section>
+
+<section class="categories">
+  <h2>Explore Our <span>Product Categories</span></h2>
+  <p class="categories-subtitle">
+    Choose from our extensive collection of digital products - all with full Master Resell Rights included.
+  </p>
+  
+  <div class="category-grid">
+    <div class="category-card">
+      <div class="category-icon">👕</div>
+      <h3>T-Shirt Design Art Bundle</h3>
+      <p>200+ ready-to-print t-shirt designs, mockups, and templates for print-on-demand businesses.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">📅</div>
+      <h3>Digital Planners & Journals</h3>
+      <p>Beautifully designed planners, journals, and organizers for GoodNotes, Notability, and PDF.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">🎨</div>
+      <h3>Lightroom Presets</h3>
+      <p>Professional photo editing presets for Lightroom Mobile & Desktop. Perfect for photographers.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">📚</div>
+      <h3>Ebooks & Guides</h3>
+      <p>High-value ebooks, guides, and reports on trending topics. Ready to resell immediately.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">🎬</div>
+      <h3>Video Templates</h3>
+      <p>Professional video templates for Premiere Pro, After Effects, and CapCut. Easy to customize.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">🎵</div>
+      <h3>Music & Audio Packs</h3>
+      <p>Royalty-free music tracks, sound effects, and audio bundles for content creators.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">🖼️</div>
+      <h3>Stock Photography</h3>
+      <p>High-resolution stock photos, backgrounds, and visual assets for commercial use.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">💼</div>
+      <h3>Business Templates</h3>
+      <p>Professional business templates, invoices, contracts, and legal documents.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">📱</div>
+      <h3>Social Media Templates</h3>
+      <p>Instagram, Pinterest, TikTok templates with Canva and Photoshop files included.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">✏️</div>
+      <h3>Fonts & Typography</h3>
+      <p>Premium fonts, script bundles, and typography packs for designers and creatives.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">🎯</div>
+      <h3>Fitness & Wellness</h3>
+      <p>Workout plans, diet guides, meditation scripts, and wellness trackers.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">🧠</div>
+      <h3>Personal Development</h3>
+      <p>Goal setting worksheets, habit trackers, productivity systems, and mindset guides.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">🍽️</div>
+      <h3>Cooking & Recipe Books</h3>
+      <p>Digital cookbooks, meal plans, recipe cards, and kitchen organization templates.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">👶</div>
+      <h3>Parenting & Education</h3>
+      <p>Educational printables, homeschooling resources, parenting guides, and kid's activities.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">💝</div>
+      <h3>Relationship Resources</h3>
+      <p>Date night ideas, couples journals, marriage guides, and communication exercises.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">💰</div>
+      <h3>Financial Templates</h3>
+      <p>Budget planners, investment trackers, financial calculators, and debt payoff sheets.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">🏠</div>
+      <h3>Home Organization</h3>
+      <p>Home management systems, cleaning schedules, pantry organizers, and decluttering guides.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">✈️</div>
+      <h3>Travel Planners</h3>
+      <p>Travel itineraries, packing lists, trip planners, and vacation journal templates.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">🎨</div>
+      <h3>Coloring Books</h3>
+      <p>Adult coloring books, kids coloring pages, and therapeutic art therapy resources.</p>
+    </div>
+    
+    <div class="category-card">
+      <div class="category-icon">📊</div>
+      <h3>Spreadsheet Templates</h3>
+      <p>Excel and Google Sheets templates for business, finance, project management, and more.</p>
+    </div>
+  </div>
+</section>
+
+<!-- <section class="product-showcase">
+  <h2>Featured <span>Product Collections</span></h2>
+  <p class="product-showcase-subtitle">
+    Check out our most popular collections that customers love to resell.
+  </p>
+  
+  <div class="product-grid">
+    <div class="product-card">
+      <div class="product-header">👕</div>
+      <div class="product-content">
+        <h3>Premium T-Shirt Bundle 2025</h3>
+        <p>250+ trendy t-shirt designs with commercial license. High-demand niches included. SVG, PNG, PSD formats.</p>
+      </div>
+    </div>
+    
+    <div class="product-card">
+      <div class="product-header">📅</div>
+      <div class="product-content">
+        <h3>Ultimate Digital Planner Collection</h3>
+        <p>12 complete planner systems with hyperlinked tabs, stickers, and templates for all devices.</p>
+      </div>
+    </div>
+    
+    <div class="product-card">
+      <div class="product-header">🎨</div>
+      <div class="product-content">
+        <h3>Lightroom Master Preset Pack</h3>
+        <p>100+ professional presets for portraits, landscapes, and social media content. Mobile & Desktop versions.</p>
+      </div>
+    </div>
+    
+    <div class="product-card">
+      <div class="product-header">📚</div>
+      <div class="product-content">
+        <h3>Ebook Bundle: 50+ Trending Topics</h3>
+        <p>Complete library of high-converting ebooks on health, wealth, relationships, and personal growth.</p>
+      </div>
+    </div>
+    
+    <div class="product-card">
+      <div class="product-header">🎬</div>
+      <div class="product-content">
+        <h3>Video Template Mega Bundle</h3>
+        <p>500+ video templates for YouTube, Instagram, TikTok, and commercials. Includes tutorials.</p>
+      </div>
+    </div>
+    
+    <div class="product-card">
+      <div class="product-header">🎵</div>
+      <div class="product-content">
+        <h3>Royalty-Free Music Library</h3>
+        <p>1000+ music tracks and sound effects for videos, podcasts, and content creation. Full commercial rights.</p>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<section class="mrr">
+  <h2>What <span>MRR</span> Means For You</h2>
+  <ul>
+    <li>✔ You can resell the products at any price you choose</li>
+    <li>✔ You keep 100% of every sale</li>
+    <li>✔ Sell on your own website or social media</li>
+    <li>✔ No monthly fees or royalties</li>
+    <li>✔ Legal resale rights included</li>
+  </ul>
+  <p style="font-size:.9rem;color:#64748b;">
+    *Results depend on effort, strategy, and consistency.
+  </p>
+</section>
+
+<section class="pricing">
+  <div class="price-box" id="store">
+    <h3>Individual Products (MRR)</h3>
+    <div class="price">$1</div>
+    <p>Buy only what you need. Each product includes resell rights.</p>
+    <a href="exyz.store" class="cta primary pricing-btn">
+      Enter Store
+    </a>
+  </div>
+
+  <div class="price-box featured" id="bundle">
+    <span class="badge">BEST VALUE</span>
+    <h3>All-In-One Bundle (MRR)</h3>
+    <div class="price">$3</div>
+    <p>Get everything. More value. More resale options.</p>
+    <a href="exyz.store" class="cta secondary pricing-btn">
+      Get Full Bundle
+    </a>
+  </div>
+</section>
+
+</div>
+
+<footer>
+© 2025 • Exyz Digital Store with MRR • Buy Smart. Resell Right.
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+  link.addEventListener('click',e=>{
+    e.preventDefault();
+    document.querySelector(link.getAttribute('href'))
+    .scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+
+</body>
+</html>

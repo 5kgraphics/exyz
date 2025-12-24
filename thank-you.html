@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - DigitalStore</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- GDPR Banner (same) -->
+    <div id="gdpr-consent" class="gdpr-banner">
+        <!-- Same GDPR banner -->
+    </div>
+
+    <!-- Header (same) -->
+    <header class="header">
+        <!-- Same header -->
+    </header>
+
+    <!-- Thank You Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="thank-you-container">
+                <!-- Success Animation -->
+                <div class="success-animation">
+                    <div class="success-circle">
+                        <i class="fas fa-check"></i>
+                    </div>
+                </div>
+                
+                <!-- Main Message -->
+                <div class="thank-you-message">
+                    <h1><i class="fas fa-gift"></i> Thank You for Your Purchase!</h1>
+                    <p class="subtitle">Your payment was successful and your digital products are ready</p>
+                    
+                    <!-- Order Summary -->
+                    <div class="order-confirmation">
+                        <div class="confirmation-card">
+                            <div class="confirmation-header">
+                                <h2><i class="fas fa-receipt"></i> Order Confirmation</h2>
+                                <span class="order-status success-badge">
+                                    <i class="fas fa-check-circle"></i> PAID
+                                </span>
+                            </div>
+                            
+                            <div class="confirmation-body">
+                                <div class="info-row">
+                                    <span class="label">Order ID:</span>
+                                    <span class="value" id="order-id">Loading...</span>
+                                </div>
+                                <div class="info-row">
+                                    <span class="label">Date:</span>
+                                    <span class="value" id="order-date">Loading...</span>
+                                </div>
+                                <div class="info-row">
+                                    <span class="label">Customer:</span>
+                                    <span class="value" id="customer-name">Loading...</span>
+                                </div>
+                                <div class="info-row">
+                                    <span class="label">Email:</span>
+                                    <span class="value" id="customer-email">Loading...</span>
+                                </div>
+                                <div class="info-row">
+                                    <span class="label">Total Paid:</span>
+                                    <span class="value total-amount" id="order-total">Loading...</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Download Instructions -->
+                    <div class="download-instructions">
+                        <div class="instructions-card">
+                            <h2><i class="fas fa-download"></i> How to Download Your Products</h2>
+                            
+                            <div class="steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h3>Check Your Email</h3>
+                                        <p>We've sent the download links to <strong id="sent-email"></strong></p>
+                                        <p class="note"><i class="fas fa-envelope"></i> Check your spam folder if you don't see it</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h3>Download Files</h3>
+                                        <p>Click the download links in the email to get your files</p>
+                                        <p class="note"><i class="fas fa-file-archive"></i> Files are in ZIP format for security</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h3>Extract & Enjoy</h3>
+                                        <p>Extract the ZIP file and start using your digital products</p>
+                                        <p class="note"><i class="fas fa-life-ring"></i> Need help? Contact our support</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Support & Next Steps -->
+                    <div class="support-section">
+                        <div class="support-grid">
+                            <div class="support-card">
+                                <div class="support-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <h3>Email Confirmation</h3>
+                                <p>You should receive the email within 5 minutes</p>
+                            </div>
+                            
+                            <div class="support-card">
+                                <div class="support-icon">
+                                    <i class="fas fa-key"></i>
+                                </div>
+                                <h3>License Included</h3>
+                                <p>All products include commercial license in the download</p>
+                            </div>
+                            
+                            <div class="support-card">
+                                <div class="support-icon">
+                                    <i class="fas fa-headset"></i>
+                                </div>
+                                <h3>Need Help?</h3>
+                                <p>Email: support@digitalstore.com<br>We reply within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Action Buttons -->
+                    <div class="thank-you-actions">
+                        <button class="btn btn-outline" id="resend-email">
+                            <i class="fas fa-paper-plane"></i> Resend Download Links
+                        </button>
+                        <a href="index.html" class="btn btn-primary">
+                            <i class="fas fa-store"></i> Continue Shopping
+                        </a>
+                        <a href="contact.html" class="btn btn-secondary">
+                            <i class="fas fa-question-circle"></i> Contact Support
+                        </a>
+                    </div>
+                    
+                    <!-- Fake Email Preview (for demo) -->
+                    <div class="email-preview">
+                        <details>
+                            <summary>
+                                <i class="fas fa-eye"></i> Preview of what your email looks like
+                            </summary>
+                            <div class="email-content">
+                                <div class="email-header">
+                                    <h3>Your DigitalStore Purchase is Ready!</h3>
+                                    <p>From: downloads@digitalstore.com</p>
+                                    <p>To: <span id="preview-email"></span></p>
+                                </div>
+                                <div class="email-body">
+                                    <p>Hello <span id="preview-name"></span>,</p>
+                                    <p>Thank you for your purchase! Here are your download links:</p>
+                                    
+                                    <div class="download-links">
+                                        <div class="download-link">
+                                            <strong>Premium Website Template</strong>
+                                            <a href="#" class="btn btn-sm btn-primary">
+                                                <i class="fas fa-download"></i> Download ZIP
+                                            </a>
+                                        </div>
+                                        <!-- More products would be listed here -->
+                                    </div>
+                                    
+                                    <p class="license-info">
+                                        <i class="fas fa-file-contract"></i> 
+                                        <strong>License:</strong> Commercial use included. See included LICENSE.txt
+                                    </p>
+                                    
+                                    <p>Need help? Reply to this email or contact support@digitalstore.com</p>
+                                    
+                                    <p>Best regards,<br>The DigitalStore Team</p>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (same) -->
+    <footer class="footer">
+        <!-- Same footer -->
+    </footer>
+
+    <!-- Scripts -->
+<script src="js/api-client.js"></script>
+<script src="js/products-secure.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/currency.js"></script>
+<script src="js/main.js"></script>
+
+<!-- For checkout page, add: -->
+<script src="js/checkout.js"></script>
+
+<!-- For thank you page, add: -->
+<script src="js/thank-you.js"></script>
+<script src="js/currency-patch.js"></script>
+</body>
+</html>

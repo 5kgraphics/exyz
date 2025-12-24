@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - DigitalStore</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- GDPR Consent Banner (same as other pages) -->
+    <div id="gdpr-consent" class="gdpr-banner">
+        <!-- Same GDPR banner from index.html -->
+    </div>
+
+    <!-- Header (same as other pages) -->
+    <header class="header">
+        <!-- Same header from index.html -->
+    </header>
+
+    <!-- Main Checkout Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Order Summary -->
+            <div class="checkout-container">
+                <div class="checkout-left">
+                    <h1><i class="fas fa-shopping-cart"></i> Checkout</h1>
+                    
+                    <!-- Order Items Summary -->
+                    <div class="order-summary">
+                        <h2>Your Order</h2>
+                        <div id="order-items">
+                            <!-- Items loaded from cart -->
+                        </div>
+                        <div class="order-total">
+                            <div class="total-line">
+                                <span>Subtotal:</span>
+                                <span id="order-subtotal">$0.00</span>
+                            </div>
+                            <div class="total-line">
+                                <span>Service Fee:</span>
+                                <span id="service-fee">$0.00</span>
+                            </div>
+                            <div class="total-line grand-total">
+                                <strong>Total:</strong>
+                                <strong id="order-total">$0.00</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="contact-info-section">
+                        <h2><i class="fas fa-user"></i> Contact Information</h2>
+                        <p class="help-text">We'll send your download links to this email</p>
+                        
+                        <div class="form-group">
+                            <label for="full-name">Full Name *</label>
+                            <input type="text" id="full-name" placeholder="John Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirm-email">Confirm Email *</label>
+                            <input type="email" id="confirm-email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+
+                    <!-- Payment Method Selection -->
+                    <div class="payment-methods">
+                        <h2><i class="fas fa-credit-card"></i> Payment Method</h2>
+                        <p class="help-text">Select how you want to pay</p>
+                        
+                        <div class="payment-options">
+                            <!-- PayPal -->
+                            <div class="payment-option">
+                                <input type="radio" id="paypal" name="payment-method" value="paypal">
+                                <label for="paypal">
+                                    <div class="payment-icon">
+                                        <i class="fab fa-paypal"></i>
+                                    </div>
+                                    <div class="payment-info">
+                                        <h3>PayPal</h3>
+                                        <p>Pay with PayPal account or credit card</p>
+                                    </div>
+                                </label>
+                            </div>
+                            
+                            <!-- Flutterwave -->
+                            <div class="payment-option">
+                                <input type="radio" id="flutterwave" name="payment-method" value="flutterwave">
+                                <label for="flutterwave">
+                                    <div class="payment-icon">
+                                        <i class="fas fa-money-bill-wave"></i>
+                                    </div>
+                                    <div class="payment-info">
+                                        <h3>Flutterwave</h3>
+                                        <p>Pay with card, bank, mobile money (Africa)</p>
+                                    </div>
+                                </label>
+                            </div>
+                            
+                            <!-- Paystack -->
+                            <div class="payment-option">
+                                <input type="radio" id="paystack" name="payment-method" value="paystack">
+                                <label for="paystack">
+                                    <div class="payment-icon">
+                                        <i class="fas fa-university"></i>
+                                    </div>
+                                    <div class="payment-info">
+                                        <h3>Paystack</h3>
+                                        <p>Pay with card, bank transfer (Nigeria)</p>
+                                    </div>
+                                </label>
+                            </div>
+                            
+                            <!-- Stripe -->
+                            <div class="payment-option">
+                                <input type="radio" id="stripe" name="payment-method" value="stripe">
+                                <label for="stripe">
+                                    <div class="payment-icon">
+                                        <i class="fab fa-stripe-s"></i>
+                                    </div>
+                                    <div class="payment-info">
+                                        <h3>Stripe</h3>
+                                        <p>Pay with card (Global)</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Payment Method Instructions -->
+                        <div class="payment-instructions" id="payment-instructions">
+                            <div class="instruction" data-method="paypal">
+                                <p><i class="fas fa-info-circle"></i> You will be redirected to PayPal to complete payment</p>
+                            </div>
+                            <div class="instruction" data-method="flutterwave">
+                                <p><i class="fas fa-info-circle"></i> You will be redcccirected to Flutterwave's secure payment page</p>
+                            </div>
+                            <div class="instruction" data-method="paystack">
+                                <p><i class="fas fa-info-circle"></i> You will be redirected to Paystack's secure payment page</p>
+                            </div>
+                            <div class="instruction" data-method="stripe">
+                                <p><i class="fas fa-info-circle"></i> A secure payment form will appear on this page</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Terms and Conditions -->
+                    <div class="terms-section">
+                        <div class="form-group">
+                            <input type="checkbox" id="terms" required>
+                            <label for="terms">
+                                I agree to the <a href="terms.html">Terms of Service</a> and understand this is a digital product with <strong>no refunds</strong> after download
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="checkbox" id="marketing" checked>
+                            <label for="marketing">
+                                Send me updates about new products and offers
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="checkout-actions">
+                        <button class="btn btn-outline" id="back-to-cart">
+                            <i class="fas fa-arrow-left"></i> Back to Cart
+                        </button>
+                        <button class="btn btn-primary" id="proceed-to-payment" disabled>
+                            <i class="fas fa-lock"></i> Proceed to Payment
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Order Summary Sidebar -->
+                <div class="checkout-right">
+                    <div class="secure-checkout">
+                        <div class="security-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Secure Checkout</span>
+                        </div>
+                        <p class="security-info">
+                            <i class="fas fa-lock"></i> All payments are encrypted and secure
+                        </p>
+                    </div>
+
+                    <!-- Download Information -->
+                    <div class="download-info">
+                        <h3><i class="fas fa-download"></i> Instant Delivery</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Immediate download after payment</li>
+                            <li><i class="fas fa-check"></i> Links sent to your email</li>
+                            <li><i class="fas fa-check"></i> Lifetime access & updates</li>
+                            <li><i class="fas fa-check"></i> Commercial license included</li>
+                        </ul>
+                    </div>
+
+                    <!-- Support Information -->
+                    <div class="support-info">
+                        <h3><i class="fas fa-life-ring"></i> Need Help?</h3>
+                        <p>Email us at: <a href="mailto:support@digitalstore.com">support@digitalstore.com</a></p>
+                        <p>We respond within 24 hours</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (same as other pages) -->
+    <footer class="footer">
+        <!-- Same footer from index.html -->
+    </footer>
+
+    <!-- Scripts -->
+<script src="js/api-client.js"></script>
+<script src="js/products-secure.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/currency.js"></script>
+<script src="js/main.js"></script>
+
+<!-- For checkout page, add: -->
+<script src="js/checkout.js"></script>
+
+<!-- For thank you page, add: -->
+<script src="js/thank-you.js"></script>
+<script src="js/currency-patch.js"></script>
+</body>
+</html>
